@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="My English Coach">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>My English Coach</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <div class="eyebrow">YOUR PERSONAL ENGLISH TRAINER</div>
+        <h1>My English Coach</h1>
+        <p class="muted">美式英语 · 每天进步一点点</p>
+      </div>
+      <div class="avatar">EN</div>
+    </header>
+
+    <section class="stats">
+      <div><strong id="streak">0</strong><span>练习天数</span></div>
+      <div><strong id="sessions">0</strong><span>完成练习</span></div>
+      <div><strong id="minutes">0</strong><span>录音次数</span></div>
+    </section>
+
+    <nav class="tabs" aria-label="练习模块">
+      <button class="tab active" data-tab="words">单词</button>
+      <button class="tab" data-tab="sentences">日常句子</button>
+      <button class="tab" data-tab="conversation">自由对话</button>
+      <button class="tab" data-tab="history">学习记录</button>
+    </nav>
+
+    <section id="practice" class="panel">
+      <div class="section-head">
+        <div><div class="eyebrow" id="modeLabel">WORD PRACTICE</div><h2 id="lessonTitle">今天练习什么？</h2></div>
+        <span class="pill">美式英语</span>
+      </div>
+
+      <div class="prompt-card">
+        <div class="small muted">请朗读下面的内容</div>
+        <div class="target" id="target">comfortable</div>
+        <div class="translation" id="translation">舒适的；自在的</div>
+        <div class="actions">
+          <button class="secondary" id="speakBtn">🔊 听标准发音</button>
+          <button class="secondary" id="nextBtn">换一个 ↗</button>
+        </div>
+      </div>
+
+      <div class="record-area">
+        <button class="record" id="recordBtn" aria-label="开始录音"><span>🎙</span><b id="recordText">开始录音</b></button>
+        <p id="recordStatus" class="muted">点击麦克风，朗读上面的英语内容</p>
+        <audio id="playback" controls hidden></audio>
+      </div>
+
+      <div class="feedback" id="feedback">
+        <div class="feedback-title">发音练习提示</div>
+        <p id="feedbackText">先听标准发音，再录下自己的声音。比较重音、元音和结尾辅音。</p>
+      </div>
+
+      <div class="transcript">
+        <label for="transcript">语音识别 / 自己听写</label>
+        <textarea id="transcript" rows="2" placeholder="如果设备支持语音识别，结果会显示在这里；也可以手动输入你实际说出的内容。"></textarea>
+        <button class="primary full" id="checkBtn">对照练习内容</button>
+        <div id="comparison" class="comparison" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="historyPanel" class="panel" hidden>
+      <div class="section-head"><div><div class="eyebrow">YOUR PROGRESS</div><h2>学习记录</h2></div></div>
+      <div id="historyList" class="history-list"></div>
+      <button class="secondary full" id="clearBtn">清空本机学习记录</button>
+    </section>
+
+    <footer>录音仅在本机临时处理，不会自动上传。请在安静环境中练习。</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
