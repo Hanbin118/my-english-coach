@@ -103,14 +103,78 @@ function renderHistory(){
 }
 $("clearBtn").addEventListener("click",()=>{if(confirm("确定清空本机所有练习记录吗？")){localStorage.removeItem("mec_history");updateStats();renderHistory();}});
 updateStats();renderLesson();
-if(recognitionAvailable){
-  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  try{
-    recognition=new SR();recognition.lang="en-US";recognition.continuous=false;recognition.interimResults=false;
-    recognition.onresult=e=>{transcript.value=e.results[0][0].transcript;};
-  }catch{}
-  $("recordStatus").textContent="可以录音。若浏览器支持语音识别，也可将识别结果填入下方进行文本对照。";
-}else{
-  $("recordStatus").textContent="当前浏览器可能不支持网页语音识别；录音回放和手动听写仍可使用。";
+// ===== 语音识别功能 =====
+const recognitionButton = $("recognitionBtn");
+const recognitionStatus = $("recognitionStatus");
+let recognitionActive = false;
+
+if (recognitionAvailable) {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+  try {
+    recognition = new SR();
+    recognition.lang = "en-US";
+    recognition.continuous = false;
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+
+    recognition.onstart = () => {
+      recognitionActive = true;
+      recognitionButton.textContent = "🎤 正在识别……";
+      recognitionStatus.textContent = "正在听你朗读，请开始说英语。";
+    };
+
+    recognition.onresult = (event) => {
+      const result = event.results[0][0].transcript;
+      transcript.value = result;
+      recognitionStatus.textContent = "识别成功！请点击「对照练习内容」查看结果。";
+    };
+
+    recognition.onerror = (event) => {
+      const messages = {
+        "not-allowed": "麦克风权限被拒绝，请允许浏览器使用麦克风。",
+        "no-speech": "没有检测到语音，请靠近麦克风再试一次。",
+        "audio-capture": "没有找到可用麦克风，请检查设备。",
+        "network": "语音识别网络服务连接失败，请检查网络。",
+        "service-not-allowed": "浏览器或系统未允许语音识别服务。"
+      };
+
+      recognitionStatus.textContent =
+        messages[event.error] || "识别失败：" + event.error;
+    };
+
+    recognition.onend = () => {
+      recognitionActive = false;
+      recognitionButton.textContent = "🎤 开始语音识别";
+
+      if (recognitionStatus.textContent.includes("正在听")) {
+        recognitionStatus.textContent = "识别已结束。如果没有文字，请再试一次。";
+      }
+    };
+
+    recognitionButton.addEventListener("click", () => {
+      if (recognitionActive) {
+        recognition.stop();
+        return;
+      }
+
+      transcript.value = "";
+      recognitionStatus.textContent = "正在启动麦克风……";
+
+      try {
+        recognition.start();
+      } catch (error) {
+        recognitionStatus.textContent =
+          "启动失败：" + error.message + "。请稍后重试。";
+      }
+    });
+
+  } catch (error) {
+    recognitionStatus.textContent = "语音识别初始化失败：" + error.message;
+  }
+
+} else {
+  recognitionStatus.textContent =
+    "当前浏览器不支持语音识别，请更换支持该功能的浏览器。";
 }
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
