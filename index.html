@@ -53,10 +53,15 @@
       </div>
 
       <div class="record-area">
-        <button class="record" id="recordBtn" aria-label="开始录音"><span>🎙</span><b id="recordText">开始录音</b></button>
-        <p id="recordStatus" class="muted">点击麦克风，朗读上面的英语内容</p>
-        <audio id="playback" controls hidden></audio>
-      </div>
+  <button class="primary full" id="recognitionBtn">🎤 开始语音识别</button>
+  <p id="recognitionStatus" class="muted">点击按钮，朗读上面的英语内容，停止说话后自动结束。</p>
+
+  <button class="record" id="recordBtn" aria-label="开始录音">
+    <span>🎙</span><b id="recordText">开始录音</b>
+  </button>
+  <p id="recordStatus" class="muted">也可以单独录音并回放自己的声音。</p>
+  <audio id="playback" controls hidden></audio>
+</div>
 
       <div class="feedback" id="feedback">
         <div class="feedback-title">发音练习提示</div>
