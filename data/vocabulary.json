@@ -1,25 +1,4 @@
-
 [
-  {
-    "id": "p001",
-    "stage": "primary",
-    "word": "apple",
-    "phonetic": "/ˈæpəl/",
-    "meaning": "苹果",
-    "example": "I eat an apple every day.",
-    "translation": "我每天吃一个苹果。",
-    "note": "注意开头元音发音。"
-  },
-  {
-    "id": "p002",
-    "stage": "primary",
-    "word": "family",
-    "phonetic": "/ˈfæməli/",
-    "meaning": "家庭；家人",
-    "example": "I love my family.",
-    "translation": "我爱我的家人。",
-    "note": "重音在第一个音节。"
-  },
   {
     "id": "j001",
     "stage": "junior",
@@ -119,5 +98,1005 @@
     "example": "We need a comprehensive plan.",
     "translation": "我们需要一个全面的计划。",
     "note": "注意重音在第三个音节。"
+  },
+  {
+    "id": "p001",
+    "stage": "primary",
+    "word": "apple",
+    "phonetic": "/ˈæpəl/",
+    "meaning": "苹果",
+    "example": "I eat an apple every day.",
+    "translation": "我每天吃一个苹果。",
+    "note": "注意开头元音发音。"
+  },
+  {
+    "id": "p002",
+    "stage": "primary",
+    "word": "family",
+    "phonetic": "/ˈfæməli/",
+    "meaning": "家庭；家人",
+    "example": "I love my family.",
+    "translation": "我爱我的家人。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p003",
+    "stage": "primary",
+    "word": "about",
+    "phonetic": "/əˈbaʊt/",
+    "meaning": "关于；大约",
+    "example": "Tell me about your school.",
+    "translation": "告诉我一些关于你学校的事。",
+    "note": "注意第二个音节的重音。"
+  },
+  {
+    "id": "p004",
+    "stage": "primary",
+    "word": "afternoon",
+    "phonetic": "/ˌæftərˈnuːn/",
+    "meaning": "下午",
+    "example": "Good afternoon, Ms. Lee.",
+    "translation": "李老师，下午好。",
+    "note": "重音在最后一个音节。"
+  },
+  {
+    "id": "p005",
+    "stage": "primary",
+    "word": "again",
+    "phonetic": "/əˈɡen/",
+    "meaning": "再一次；又",
+    "example": "Please say it again.",
+    "translation": "请再说一遍。",
+    "note": "美式英语中常读作 /əˈɡen/。"
+  },
+  {
+    "id": "p006",
+    "stage": "primary",
+    "word": "age",
+    "phonetic": "/eɪdʒ/",
+    "meaning": "年龄",
+    "example": "What is your age?",
+    "translation": "你多大了？",
+    "note": "词尾 /dʒ/ 要读完整。"
+  },
+  {
+    "id": "p007",
+    "stage": "primary",
+    "word": "all",
+    "phonetic": "/ɔːl/",
+    "meaning": "全部；所有",
+    "example": "All my friends are here.",
+    "translation": "我所有的朋友都在这里。",
+    "note": "注意元音和词尾的 /l/。"
+  },
+  {
+    "id": "p008",
+    "stage": "primary",
+    "word": "animal",
+    "phonetic": "/ˈænɪməl/",
+    "meaning": "动物",
+    "example": "The panda is a lovely animal.",
+    "translation": "熊猫是一种可爱的动物。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p009",
+    "stage": "primary",
+    "word": "answer",
+    "phonetic": "/ˈænsər/",
+    "meaning": "回答；答案",
+    "example": "Can you answer this question?",
+    "translation": "你能回答这个问题吗？",
+    "note": "开头 a 发 /æ/。"
+  },
+  {
+    "id": "p010",
+    "stage": "primary",
+    "word": "any",
+    "phonetic": "/ˈeni/",
+    "meaning": "任何；一些",
+    "example": "Do you have any questions?",
+    "translation": "你有什么问题吗？",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p011",
+    "stage": "primary",
+    "word": "April",
+    "phonetic": "/ˈeɪprəl/",
+    "meaning": "四月",
+    "example": "My birthday is in April.",
+    "translation": "我的生日在四月。",
+    "note": "首音节重读。"
+  },
+  {
+    "id": "p012",
+    "stage": "primary",
+    "word": "arm",
+    "phonetic": "/ɑːrm/",
+    "meaning": "手臂",
+    "example": "Raise your right arm.",
+    "translation": "举起你的右臂。",
+    "note": "注意美式卷舌音 /r/。"
+  },
+  {
+    "id": "p013",
+    "stage": "primary",
+    "word": "around",
+    "phonetic": "/əˈraʊnd/",
+    "meaning": "在……周围；大约",
+    "example": "We walk around the park.",
+    "translation": "我们绕着公园散步。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p014",
+    "stage": "primary",
+    "word": "ask",
+    "phonetic": "/æsk/",
+    "meaning": "询问；请求",
+    "example": "May I ask a question?",
+    "translation": "我可以问一个问题吗？",
+    "note": "注意 /æ/ 的口型。"
+  },
+  {
+    "id": "p015",
+    "stage": "primary",
+    "word": "August",
+    "phonetic": "/ˈɔːɡəst/",
+    "meaning": "八月",
+    "example": "School starts in August.",
+    "translation": "学校八月开学。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p016",
+    "stage": "primary",
+    "word": "aunt",
+    "phonetic": "/ænt/",
+    "meaning": "姑母；姨母；伯母",
+    "example": "My aunt lives in Beijing.",
+    "translation": "我的阿姨住在北京。",
+    "note": "注意 /æ/ 的发音。"
+  },
+  {
+    "id": "p017",
+    "stage": "primary",
+    "word": "baby",
+    "phonetic": "/ˈbeɪbi/",
+    "meaning": "婴儿",
+    "example": "The baby is sleeping.",
+    "translation": "婴儿正在睡觉。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p018",
+    "stage": "primary",
+    "word": "back",
+    "phonetic": "/bæk/",
+    "meaning": "背部；后面；回来",
+    "example": "Put your bag on your back.",
+    "translation": "把包背在背上。",
+    "note": "注意词尾 /k/。"
+  },
+  {
+    "id": "p019",
+    "stage": "primary",
+    "word": "bad",
+    "phonetic": "/bæd/",
+    "meaning": "坏的；糟糕的",
+    "example": "It is not a bad idea.",
+    "translation": "这不是个坏主意。",
+    "note": "元音发 /æ/。"
+  },
+  {
+    "id": "p020",
+    "stage": "primary",
+    "word": "bag",
+    "phonetic": "/bæɡ/",
+    "meaning": "包；袋子",
+    "example": "My books are in the bag.",
+    "translation": "我的书在包里。",
+    "note": "注意词尾 /ɡ/。"
+  },
+  {
+    "id": "p021",
+    "stage": "primary",
+    "word": "ball",
+    "phonetic": "/bɔːl/",
+    "meaning": "球",
+    "example": "Let's play with the ball.",
+    "translation": "我们一起玩球吧。",
+    "note": "注意词尾 /l/。"
+  },
+  {
+    "id": "p022",
+    "stage": "primary",
+    "word": "banana",
+    "phonetic": "/bəˈnænə/",
+    "meaning": "香蕉",
+    "example": "I have a banana for breakfast.",
+    "translation": "我早餐吃一根香蕉。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p023",
+    "stage": "primary",
+    "word": "bank",
+    "phonetic": "/bæŋk/",
+    "meaning": "银行",
+    "example": "The bank is near my home.",
+    "translation": "银行在我家附近。",
+    "note": "注意 /ŋk/ 连在一起。"
+  },
+  {
+    "id": "p024",
+    "stage": "primary",
+    "word": "baseball",
+    "phonetic": "/ˈbeɪsbɔːl/",
+    "meaning": "棒球",
+    "example": "He plays baseball after school.",
+    "translation": "他放学后打棒球。",
+    "note": "两个部分连贯读出。"
+  },
+  {
+    "id": "p025",
+    "stage": "primary",
+    "word": "basket",
+    "phonetic": "/ˈbæskɪt/",
+    "meaning": "篮子",
+    "example": "The apples are in the basket.",
+    "translation": "苹果在篮子里。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p026",
+    "stage": "primary",
+    "word": "bathroom",
+    "phonetic": "/ˈbæθruːm/",
+    "meaning": "浴室；卫生间",
+    "example": "The bathroom is upstairs.",
+    "translation": "卫生间在楼上。",
+    "note": "注意 th 的舌齿摩擦音。"
+  },
+  {
+    "id": "p027",
+    "stage": "primary",
+    "word": "beach",
+    "phonetic": "/biːtʃ/",
+    "meaning": "海滩",
+    "example": "We play on the beach.",
+    "translation": "我们在海滩上玩。",
+    "note": "词尾 /tʃ/ 像轻微的“吃”起始音。"
+  },
+  {
+    "id": "p028",
+    "stage": "primary",
+    "word": "beautiful",
+    "phonetic": "/ˈbjuːtɪfəl/",
+    "meaning": "美丽的",
+    "example": "What a beautiful flower!",
+    "translation": "多么漂亮的花啊！",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p029",
+    "stage": "primary",
+    "word": "because",
+    "phonetic": "/bɪˈkɔːz/",
+    "meaning": "因为",
+    "example": "I am happy because it is sunny.",
+    "translation": "因为天气晴朗，所以我很开心。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p030",
+    "stage": "primary",
+    "word": "bed",
+    "phonetic": "/bed/",
+    "meaning": "床",
+    "example": "I go to bed at nine.",
+    "translation": "我九点上床睡觉。",
+    "note": "词尾 /d/ 要轻轻收住。"
+  },
+  {
+    "id": "p031",
+    "stage": "primary",
+    "word": "bedroom",
+    "phonetic": "/ˈbedruːm/",
+    "meaning": "卧室",
+    "example": "My bedroom is small.",
+    "translation": "我的卧室很小。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p032",
+    "stage": "primary",
+    "word": "begin",
+    "phonetic": "/bɪˈɡɪn/",
+    "meaning": "开始",
+    "example": "The class begins at eight.",
+    "translation": "课程八点开始。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p033",
+    "stage": "primary",
+    "word": "behind",
+    "phonetic": "/bɪˈhaɪnd/",
+    "meaning": "在……后面",
+    "example": "The cat is behind the door.",
+    "translation": "猫在门后面。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p034",
+    "stage": "primary",
+    "word": "best",
+    "phonetic": "/best/",
+    "meaning": "最好的",
+    "example": "She is my best friend.",
+    "translation": "她是我最好的朋友。",
+    "note": "词尾 /st/ 不要漏掉。"
+  },
+  {
+    "id": "p035",
+    "stage": "primary",
+    "word": "better",
+    "phonetic": "/ˈbetər/",
+    "meaning": "更好的",
+    "example": "This book is better.",
+    "translation": "这本书更好。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p036",
+    "stage": "primary",
+    "word": "between",
+    "phonetic": "/bɪˈtwiːn/",
+    "meaning": "在……之间",
+    "example": "The shop is between two banks.",
+    "translation": "商店在两家银行之间。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p037",
+    "stage": "primary",
+    "word": "big",
+    "phonetic": "/bɪɡ/",
+    "meaning": "大的",
+    "example": "They live in a big house.",
+    "translation": "他们住在一栋大房子里。",
+    "note": "注意短元音 /ɪ/。"
+  },
+  {
+    "id": "p038",
+    "stage": "primary",
+    "word": "bird",
+    "phonetic": "/bɝːd/",
+    "meaning": "鸟",
+    "example": "A bird is in the tree.",
+    "translation": "树上有一只鸟。",
+    "note": "注意美式卷舌元音 /ɝː/。"
+  },
+  {
+    "id": "p039",
+    "stage": "primary",
+    "word": "birthday",
+    "phonetic": "/ˈbɝːθdeɪ/",
+    "meaning": "生日",
+    "example": "Happy birthday to you!",
+    "translation": "祝你生日快乐！",
+    "note": "注意 bird 一样的卷舌元音。"
+  },
+  {
+    "id": "p040",
+    "stage": "primary",
+    "word": "black",
+    "phonetic": "/blæk/",
+    "meaning": "黑色的",
+    "example": "The cat is black.",
+    "translation": "这只猫是黑色的。",
+    "note": "开头 /bl/ 连读。"
+  },
+  {
+    "id": "p041",
+    "stage": "primary",
+    "word": "blue",
+    "phonetic": "/bluː/",
+    "meaning": "蓝色的",
+    "example": "The sky is blue.",
+    "translation": "天空是蓝色的。",
+    "note": "元音 /uː/ 要饱满。"
+  },
+  {
+    "id": "p042",
+    "stage": "primary",
+    "word": "boat",
+    "phonetic": "/boʊt/",
+    "meaning": "船",
+    "example": "The boat is on the lake.",
+    "translation": "船在湖面上。",
+    "note": "注意双元音 /oʊ/。"
+  },
+  {
+    "id": "p043",
+    "stage": "primary",
+    "word": "body",
+    "phonetic": "/ˈbɑːdi/",
+    "meaning": "身体",
+    "example": "Exercise is good for your body.",
+    "translation": "运动对你的身体有好处。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p044",
+    "stage": "primary",
+    "word": "book",
+    "phonetic": "/bʊk/",
+    "meaning": "书",
+    "example": "This is my English book.",
+    "translation": "这是我的英语书。",
+    "note": "注意短元音 /ʊ/。"
+  },
+  {
+    "id": "p045",
+    "stage": "primary",
+    "word": "bottle",
+    "phonetic": "/ˈbɑːtəl/",
+    "meaning": "瓶子",
+    "example": "Please give me a bottle of water.",
+    "translation": "请给我一瓶水。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p046",
+    "stage": "primary",
+    "word": "box",
+    "phonetic": "/bɑːks/",
+    "meaning": "盒子",
+    "example": "The toy is in the box.",
+    "translation": "玩具在盒子里。",
+    "note": "词尾 /ks/ 要读清楚。"
+  },
+  {
+    "id": "p047",
+    "stage": "primary",
+    "word": "boy",
+    "phonetic": "/bɔɪ/",
+    "meaning": "男孩",
+    "example": "The boy is my brother.",
+    "translation": "这个男孩是我的兄弟。",
+    "note": "注意双元音 /ɔɪ/。"
+  },
+  {
+    "id": "p048",
+    "stage": "primary",
+    "word": "bread",
+    "phonetic": "/bred/",
+    "meaning": "面包",
+    "example": "I eat bread for breakfast.",
+    "translation": "我早餐吃面包。",
+    "note": "注意 /e/，不要拖长。"
+  },
+  {
+    "id": "p049",
+    "stage": "primary",
+    "word": "breakfast",
+    "phonetic": "/ˈbrekfəst/",
+    "meaning": "早餐",
+    "example": "We have breakfast at seven.",
+    "translation": "我们七点吃早餐。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p050",
+    "stage": "primary",
+    "word": "brother",
+    "phonetic": "/ˈbrʌðər/",
+    "meaning": "兄弟",
+    "example": "My brother likes music.",
+    "translation": "我哥哥喜欢音乐。",
+    "note": "注意 /ð/，舌尖轻触齿间。"
+  },
+  {
+    "id": "p051",
+    "stage": "primary",
+    "word": "brown",
+    "phonetic": "/braʊn/",
+    "meaning": "棕色的",
+    "example": "The dog is brown.",
+    "translation": "这只狗是棕色的。",
+    "note": "注意双元音 /aʊ/。"
+  },
+  {
+    "id": "p052",
+    "stage": "primary",
+    "word": "bus",
+    "phonetic": "/bʌs/",
+    "meaning": "公共汽车",
+    "example": "I go to school by bus.",
+    "translation": "我乘公共汽车去上学。",
+    "note": "短元音 /ʌ/。"
+  },
+  {
+    "id": "p053",
+    "stage": "primary",
+    "word": "busy",
+    "phonetic": "/ˈbɪzi/",
+    "meaning": "忙碌的",
+    "example": "My mother is busy today.",
+    "translation": "我妈妈今天很忙。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p054",
+    "stage": "primary",
+    "word": "but",
+    "phonetic": "/bʌt/",
+    "meaning": "但是",
+    "example": "I like tea, but I don't like coffee.",
+    "translation": "我喜欢茶，但不喜欢咖啡。",
+    "note": "注意短元音 /ʌ/。"
+  },
+  {
+    "id": "p055",
+    "stage": "primary",
+    "word": "buy",
+    "phonetic": "/baɪ/",
+    "meaning": "买",
+    "example": "I want to buy a new pen.",
+    "translation": "我想买一支新钢笔。",
+    "note": "注意双元音 /aɪ/。"
+  },
+  {
+    "id": "p056",
+    "stage": "primary",
+    "word": "cake",
+    "phonetic": "/keɪk/",
+    "meaning": "蛋糕",
+    "example": "We made a cake together.",
+    "translation": "我们一起做了一个蛋糕。",
+    "note": "注意词尾不发音的 e。"
+  },
+  {
+    "id": "p057",
+    "stage": "primary",
+    "word": "call",
+    "phonetic": "/kɔːl/",
+    "meaning": "打电话；称呼",
+    "example": "Please call me tomorrow.",
+    "translation": "请明天给我打电话。",
+    "note": "词尾 /l/ 要清楚。"
+  },
+  {
+    "id": "p058",
+    "stage": "primary",
+    "word": "camera",
+    "phonetic": "/ˈkæmərə/",
+    "meaning": "照相机",
+    "example": "This camera is very small.",
+    "translation": "这台相机很小。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p059",
+    "stage": "primary",
+    "word": "can",
+    "phonetic": "/kæn/",
+    "meaning": "能；会；可以",
+    "example": "I can swim.",
+    "translation": "我会游泳。",
+    "note": "重读时元音为 /æ/。"
+  },
+  {
+    "id": "p060",
+    "stage": "primary",
+    "word": "candy",
+    "phonetic": "/ˈkændi/",
+    "meaning": "糖果",
+    "example": "The children like candy.",
+    "translation": "孩子们喜欢糖果。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p061",
+    "stage": "primary",
+    "word": "cap",
+    "phonetic": "/kæp/",
+    "meaning": "帽子",
+    "example": "He wears a blue cap.",
+    "translation": "他戴着一顶蓝色帽子。",
+    "note": "注意词尾 /p/。"
+  },
+  {
+    "id": "p062",
+    "stage": "primary",
+    "word": "car",
+    "phonetic": "/kɑːr/",
+    "meaning": "汽车",
+    "example": "My father has a car.",
+    "translation": "我爸爸有一辆汽车。",
+    "note": "美式发音带卷舌音 /r/。"
+  },
+  {
+    "id": "p063",
+    "stage": "primary",
+    "word": "card",
+    "phonetic": "/kɑːrd/",
+    "meaning": "卡片",
+    "example": "I got a birthday card.",
+    "translation": "我收到了一张生日贺卡。",
+    "note": "注意词尾卷舌音。"
+  },
+  {
+    "id": "p064",
+    "stage": "primary",
+    "word": "careful",
+    "phonetic": "/ˈkerfəl/",
+    "meaning": "小心的；仔细的",
+    "example": "Be careful when you cross the road.",
+    "translation": "过马路时要小心。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p065",
+    "stage": "primary",
+    "word": "carry",
+    "phonetic": "/ˈkæri/",
+    "meaning": "携带；搬运",
+    "example": "Can you carry this bag?",
+    "translation": "你能拿这个包吗？",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p066",
+    "stage": "primary",
+    "word": "cat",
+    "phonetic": "/kæt/",
+    "meaning": "猫",
+    "example": "The cat is under the table.",
+    "translation": "猫在桌子下面。",
+    "note": "注意 /æ/ 的口型。"
+  },
+  {
+    "id": "p067",
+    "stage": "primary",
+    "word": "chair",
+    "phonetic": "/tʃer/",
+    "meaning": "椅子",
+    "example": "Please sit on the chair.",
+    "translation": "请坐在椅子上。",
+    "note": "开头 /tʃ/ 要完整。"
+  },
+  {
+    "id": "p068",
+    "stage": "primary",
+    "word": "change",
+    "phonetic": "/tʃeɪndʒ/",
+    "meaning": "改变；零钱",
+    "example": "I need to change my clothes.",
+    "translation": "我需要换衣服。",
+    "note": "注意词尾 /dʒ/。"
+  },
+  {
+    "id": "p069",
+    "stage": "primary",
+    "word": "cheap",
+    "phonetic": "/tʃiːp/",
+    "meaning": "便宜的",
+    "example": "This pen is cheap.",
+    "translation": "这支笔很便宜。",
+    "note": "注意长元音 /iː/。"
+  },
+  {
+    "id": "p070",
+    "stage": "primary",
+    "word": "child",
+    "phonetic": "/tʃaɪld/",
+    "meaning": "孩子",
+    "example": "The child is happy.",
+    "translation": "这个孩子很开心。",
+    "note": "注意双元音 /aɪ/。"
+  },
+  {
+    "id": "p071",
+    "stage": "primary",
+    "word": "children",
+    "phonetic": "/ˈtʃɪldrən/",
+    "meaning": "孩子们",
+    "example": "The children are playing.",
+    "translation": "孩子们正在玩耍。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p072",
+    "stage": "primary",
+    "word": "city",
+    "phonetic": "/ˈsɪti/",
+    "meaning": "城市",
+    "example": "I live in a big city.",
+    "translation": "我住在一座大城市里。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p073",
+    "stage": "primary",
+    "word": "class",
+    "phonetic": "/klæs/",
+    "meaning": "班级；课",
+    "example": "Our English class is fun.",
+    "translation": "我们的英语课很有趣。",
+    "note": "开头 /kl/ 连读。"
+  },
+  {
+    "id": "p074",
+    "stage": "primary",
+    "word": "classroom",
+    "phonetic": "/ˈklæsruːm/",
+    "meaning": "教室",
+    "example": "The classroom is clean.",
+    "translation": "教室很干净。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p075",
+    "stage": "primary",
+    "word": "clean",
+    "phonetic": "/kliːn/",
+    "meaning": "干净的；打扫",
+    "example": "Please keep your room clean.",
+    "translation": "请保持房间整洁。",
+    "note": "注意长元音 /iː/。"
+  },
+  {
+    "id": "p076",
+    "stage": "primary",
+    "word": "clock",
+    "phonetic": "/klɑːk/",
+    "meaning": "钟；时钟",
+    "example": "The clock says nine.",
+    "translation": "钟显示九点。",
+    "note": "开头 /kl/ 连读。"
+  },
+  {
+    "id": "p077",
+    "stage": "primary",
+    "word": "close",
+    "phonetic": "/kloʊz/",
+    "meaning": "关闭；靠近",
+    "example": "Please close the door.",
+    "translation": "请关上门。",
+    "note": "动词读作 /kloʊz/。"
+  },
+  {
+    "id": "p078",
+    "stage": "primary",
+    "word": "clothes",
+    "phonetic": "/kloʊðz/",
+    "meaning": "衣服",
+    "example": "My clothes are in the closet.",
+    "translation": "我的衣服在衣柜里。",
+    "note": "注意 /ðz/ 的连续发音。"
+  },
+  {
+    "id": "p079",
+    "stage": "primary",
+    "word": "cloud",
+    "phonetic": "/klaʊd/",
+    "meaning": "云",
+    "example": "There is a cloud in the sky.",
+    "translation": "天空中有一朵云。",
+    "note": "注意双元音 /aʊ/。"
+  },
+  {
+    "id": "p080",
+    "stage": "primary",
+    "word": "cloudy",
+    "phonetic": "/ˈklaʊdi/",
+    "meaning": "多云的",
+    "example": "It is cloudy today.",
+    "translation": "今天多云。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p081",
+    "stage": "primary",
+    "word": "coat",
+    "phonetic": "/koʊt/",
+    "meaning": "外套；大衣",
+    "example": "Put on your coat.",
+    "translation": "穿上你的外套。",
+    "note": "注意双元音 /oʊ/。"
+  },
+  {
+    "id": "p082",
+    "stage": "primary",
+    "word": "coffee",
+    "phonetic": "/ˈkɔːfi/",
+    "meaning": "咖啡",
+    "example": "I drink coffee in the morning.",
+    "translation": "我早上喝咖啡。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p083",
+    "stage": "primary",
+    "word": "cold",
+    "phonetic": "/koʊld/",
+    "meaning": "寒冷的；感冒",
+    "example": "It is cold outside.",
+    "translation": "外面很冷。",
+    "note": "注意词尾 /ld/。"
+  },
+  {
+    "id": "p084",
+    "stage": "primary",
+    "word": "color",
+    "phonetic": "/ˈkʌlər/",
+    "meaning": "颜色",
+    "example": "What is your favorite color?",
+    "translation": "你最喜欢什么颜色？",
+    "note": "美式拼写是 color。"
+  },
+  {
+    "id": "p085",
+    "stage": "primary",
+    "word": "come",
+    "phonetic": "/kʌm/",
+    "meaning": "来；来到",
+    "example": "Come and see me.",
+    "translation": "过来看看我。",
+    "note": "注意短元音 /ʌ/。"
+  },
+  {
+    "id": "p086",
+    "stage": "primary",
+    "word": "computer",
+    "phonetic": "/kəmˈpjuːtər/",
+    "meaning": "电脑",
+    "example": "I use a computer every day.",
+    "translation": "我每天使用电脑。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p087",
+    "stage": "primary",
+    "word": "cook",
+    "phonetic": "/kʊk/",
+    "meaning": "做饭；厨师",
+    "example": "I can cook eggs.",
+    "translation": "我会煎鸡蛋。",
+    "note": "注意短元音 /ʊ/。"
+  },
+  {
+    "id": "p088",
+    "stage": "primary",
+    "word": "cool",
+    "phonetic": "/kuːl/",
+    "meaning": "凉爽的；酷的",
+    "example": "The weather is cool today.",
+    "translation": "今天天气凉爽。",
+    "note": "注意长元音 /uː/。"
+  },
+  {
+    "id": "p089",
+    "stage": "primary",
+    "word": "cousin",
+    "phonetic": "/ˈkʌzən/",
+    "meaning": "堂兄弟姐妹；表兄弟姐妹",
+    "example": "My cousin is ten years old.",
+    "translation": "我的表亲十岁了。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p090",
+    "stage": "primary",
+    "word": "cow",
+    "phonetic": "/kaʊ/",
+    "meaning": "奶牛",
+    "example": "The cow is eating grass.",
+    "translation": "奶牛正在吃草。",
+    "note": "注意双元音 /aʊ/。"
+  },
+  {
+    "id": "p091",
+    "stage": "primary",
+    "word": "cry",
+    "phonetic": "/kraɪ/",
+    "meaning": "哭",
+    "example": "The baby does not cry.",
+    "translation": "这个婴儿没有哭。",
+    "note": "注意双元音 /aɪ/。"
+  },
+  {
+    "id": "p092",
+    "stage": "primary",
+    "word": "cup",
+    "phonetic": "/kʌp/",
+    "meaning": "杯子",
+    "example": "I need a cup of tea.",
+    "translation": "我需要一杯茶。",
+    "note": "注意短元音 /ʌ/。"
+  },
+  {
+    "id": "p093",
+    "stage": "primary",
+    "word": "cute",
+    "phonetic": "/kjuːt/",
+    "meaning": "可爱的",
+    "example": "That puppy is so cute.",
+    "translation": "那只小狗真可爱。",
+    "note": "注意开头的 /kj/。"
+  },
+  {
+    "id": "p094",
+    "stage": "primary",
+    "word": "dad",
+    "phonetic": "/dæd/",
+    "meaning": "爸爸",
+    "example": "My dad is at work.",
+    "translation": "我爸爸在工作。",
+    "note": "注意两个 /d/。"
+  },
+  {
+    "id": "p095",
+    "stage": "primary",
+    "word": "dance",
+    "phonetic": "/dæns/",
+    "meaning": "跳舞",
+    "example": "They dance after school.",
+    "translation": "他们放学后跳舞。",
+    "note": "注意词尾 /ns/。"
+  },
+  {
+    "id": "p096",
+    "stage": "primary",
+    "word": "December",
+    "phonetic": "/dɪˈsembər/",
+    "meaning": "十二月",
+    "example": "December is the last month of the year.",
+    "translation": "十二月是一年中的最后一个月。",
+    "note": "重音在第二个音节。"
+  },
+  {
+    "id": "p097",
+    "stage": "primary",
+    "word": "desk",
+    "phonetic": "/desk/",
+    "meaning": "书桌；课桌",
+    "example": "My pencil is on the desk.",
+    "translation": "我的铅笔在课桌上。",
+    "note": "词尾 /sk/ 不要漏掉。"
+  },
+  {
+    "id": "p098",
+    "stage": "primary",
+    "word": "different",
+    "phonetic": "/ˈdɪfərənt/",
+    "meaning": "不同的",
+    "example": "We have different ideas.",
+    "translation": "我们有不同的想法。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p099",
+    "stage": "primary",
+    "word": "dinner",
+    "phonetic": "/ˈdɪnər/",
+    "meaning": "晚餐",
+    "example": "We eat dinner at six.",
+    "translation": "我们六点吃晚餐。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "p100",
+    "stage": "primary",
+    "word": "dirty",
+    "phonetic": "/ˈdɝːti/",
+    "meaning": "脏的",
+    "example": "Your shoes are dirty.",
+    "translation": "你的鞋子脏了。",
+    "note": "注意美式卷舌元音。"
   }
 ]
