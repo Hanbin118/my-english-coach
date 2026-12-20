@@ -159,6 +159,7 @@ function renderHistory(){
 }
 $("clearBtn").addEventListener("click",()=>{if(confirm("确定清空本机所有练习记录吗？")){localStorage.removeItem("mec_history");updateStats();renderHistory();}});
 updateStats();renderLesson();
+loadVocabulary();
 // ===== 语音识别功能 =====
 const recognitionButton = $("recognitionBtn");
 const recognitionStatus = $("recognitionStatus");
