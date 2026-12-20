@@ -83,7 +83,7 @@ function renderLesson(){
   $("modeLabel").textContent = mode==="words"?"WORD PRACTICE":mode==="sentences"?"DAILY SENTENCES":"FREE SPEAKING";
   $("lessonTitle").textContent = mode==="words"?"单词发音":mode==="sentences"?"日常句子":"自由表达";
 
-  $("vocab-tools")?.hidden = mode !== "words";
+ $("vocab-tools").hidden = mode !== "words";
   transcript.value="";
   $("comparison").innerHTML="";
   $("playback").hidden=true;
