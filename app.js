@@ -26,15 +26,71 @@ const target = $("target"), translation = $("translation"), transcript = $("tran
 const recognitionAvailable = !!(window.SpeechRecognition || window.webkitSpeechRecognition);
 let recognition = null;
 
-function current(){ return lessons[mode][index % lessons[mode].length]; }
+let vocabulary = [];
+let filteredVocabulary = [];
+
+function current(){
+  if(mode === "words"){
+    if(filteredVocabulary.length === 0){
+      return ["没有找到匹配单词", "请更换搜索内容或学习阶段", "暂无练习内容"];
+    }
+    const item = filteredVocabulary[index % filteredVocabulary.length];
+    return [
+      item.word,
+      (item.phonetic ? item.phonetic + " · " : "") + item.meaning,
+      (item.note || "") + (item.example ? " 例句：" + item.example + "（" + item.translation + "）" : "")
+    ];
+  }
+  return lessons[mode][index % lessons[mode].length];
+}
+
+function filterVocabulary(){
+  const stage = $("stageSelect").value;
+  const keyword = $("vocabSearch").value.trim().toLowerCase();
+
+  filteredVocabulary = vocabulary.filter(item =>
+    item.stage === stage &&
+    (!keyword ||
+      item.word.toLowerCase().includes(keyword) ||
+      item.meaning.includes(keyword))
+  );
+
+  index = 0;
+  $("vocabCount").textContent = "当前阶段找到 " + filteredVocabulary.length + " 个单词";
+  renderLesson();
+}
+
+async function loadVocabulary(){
+  try{
+    const response = await fetch("./data/vocabulary.json");
+    if(!response.ok) throw new Error("词库文件读取失败");
+
+    vocabulary = await response.json();
+    filterVocabulary();
+  }catch(error){
+    $("vocabCount").textContent = "词库加载失败，请检查网络或文件路径。";
+    console.error(error);
+  }
+}
+
 function renderLesson(){
-  const item=current(); target.textContent=item[0]; translation.textContent=item[1];
-  $("feedbackText").textContent=item[2];
+  const item = current();
+
+  target.textContent = item[0];
+  translation.textContent = item[1];
+  $("feedbackText").textContent = item[2];
+
   $("modeLabel").textContent = mode==="words"?"WORD PRACTICE":mode==="sentences"?"DAILY SENTENCES":"FREE SPEAKING";
   $("lessonTitle").textContent = mode==="words"?"单词发音":mode==="sentences"?"日常句子":"自由表达";
-  transcript.value=""; $("comparison").innerHTML="";
+
+  $("vocab-tools")?.hidden = mode !== "words";
+  transcript.value="";
+  $("comparison").innerHTML="";
   $("playback").hidden=true;
 }
+
+$("stageSelect").addEventListener("change", filterVocabulary);
+$("vocabSearch").addEventListener("input", filterVocabulary);
 function speak(text){
   if(!("speechSynthesis" in window)){alert("当前浏览器暂不支持语音合成。");return;}
   speechSynthesis.cancel();
