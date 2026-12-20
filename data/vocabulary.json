@@ -1098,5 +1098,985 @@
     "example": "Your shoes are dirty.",
     "translation": "你的鞋子脏了。",
     "note": "注意美式卷舌元音。"
+  },
+  {
+    "id": "j003",
+    "stage": "junior",
+    "word": "ability",
+    "phonetic": "/əˈbɪləti/",
+    "meaning": "能力",
+    "example": "Reading can improve your ability.",
+    "translation": "阅读可以提高你的能力。",
+    "note": ""
+  },
+  {
+    "id": "j004",
+    "stage": "junior",
+    "word": "able",
+    "phonetic": "/ˈeɪbəl/",
+    "meaning": "能够的",
+    "example": "She is able to swim.",
+    "translation": "她会游泳。",
+    "note": ""
+  },
+  {
+    "id": "j005",
+    "stage": "junior",
+    "word": "accept",
+    "phonetic": "/əkˈsept/",
+    "meaning": "接受",
+    "example": "He accepted my invitation.",
+    "translation": "他接受了我的邀请。",
+    "note": ""
+  },
+  {
+    "id": "j006",
+    "stage": "junior",
+    "word": "accident",
+    "phonetic": "/ˈæksɪdənt/",
+    "meaning": "事故",
+    "example": "There was a car accident yesterday.",
+    "translation": "昨天发生了一起车祸。",
+    "note": ""
+  },
+  {
+    "id": "j007",
+    "stage": "junior",
+    "word": "active",
+    "phonetic": "/ˈæktɪv/",
+    "meaning": "活跃的；积极的",
+    "example": "My brother is very active.",
+    "translation": "我弟弟非常活跃。",
+    "note": ""
+  },
+  {
+    "id": "j008",
+    "stage": "junior",
+    "word": "activity",
+    "phonetic": "/ækˈtɪvəti/",
+    "meaning": "活动",
+    "example": "We have an outdoor activity today.",
+    "translation": "今天我们有一项户外活动。",
+    "note": ""
+  },
+  {
+    "id": "j009",
+    "stage": "junior",
+    "word": "address",
+    "phonetic": "/əˈdres/",
+    "meaning": "地址",
+    "example": "Please write your home address here.",
+    "translation": "请在这里写下你的家庭地址。",
+    "note": ""
+  },
+  {
+    "id": "j010",
+    "stage": "junior",
+    "word": "advice",
+    "phonetic": "/ədˈvaɪs/",
+    "meaning": "建议",
+    "example": "My teacher gave me some good advice.",
+    "translation": "老师给了我一些好建议。",
+    "note": ""
+  },
+  {
+    "id": "j011",
+    "stage": "junior",
+    "word": "afraid",
+    "phonetic": "/əˈfreɪd/",
+    "meaning": "害怕的",
+    "example": "Don't be afraid to ask questions.",
+    "translation": "不要害怕提问。",
+    "note": ""
+  },
+  {
+    "id": "j012",
+    "stage": "junior",
+    "word": "agree",
+    "phonetic": "/əˈɡriː/",
+    "meaning": "同意",
+    "example": "I agree with you.",
+    "translation": "我同意你的看法。",
+    "note": ""
+  },
+  {
+    "id": "j013",
+    "stage": "junior",
+    "word": "allow",
+    "phonetic": "/əˈlaʊ/",
+    "meaning": "允许",
+    "example": "My parents allow me to play outside.",
+    "translation": "父母允许我出去玩。",
+    "note": ""
+  },
+  {
+    "id": "j014",
+    "stage": "junior",
+    "word": "almost",
+    "phonetic": "/ˈɔːlmoʊst/",
+    "meaning": "几乎",
+    "example": "The work is almost finished.",
+    "translation": "工作几乎完成了。",
+    "note": ""
+  },
+  {
+    "id": "j015",
+    "stage": "junior",
+    "word": "alone",
+    "phonetic": "/əˈloʊn/",
+    "meaning": "独自；单独",
+    "example": "She lives alone.",
+    "translation": "她独自生活。",
+    "note": ""
+  },
+  {
+    "id": "j016",
+    "stage": "junior",
+    "word": "already",
+    "phonetic": "/ɔːlˈredi/",
+    "meaning": "已经",
+    "example": "I have already finished my homework.",
+    "translation": "我已经完成作业了。",
+    "note": ""
+  },
+  {
+    "id": "j017",
+    "stage": "junior",
+    "word": "although",
+    "phonetic": "/ɔːlˈðoʊ/",
+    "meaning": "虽然",
+    "example": "Although it was cold, we went out.",
+    "translation": "虽然天气很冷，我们还是出去了。",
+    "note": ""
+  },
+  {
+    "id": "j018",
+    "stage": "junior",
+    "word": "amazing",
+    "phonetic": "/əˈmeɪzɪŋ/",
+    "meaning": "令人惊奇的",
+    "example": "The view is amazing.",
+    "translation": "景色令人惊叹。",
+    "note": ""
+  },
+  {
+    "id": "j019",
+    "stage": "junior",
+    "word": "among",
+    "phonetic": "/əˈmʌŋ/",
+    "meaning": "在……之中",
+    "example": "She was sitting among her friends.",
+    "translation": "她坐在朋友们中间。",
+    "note": ""
+  },
+  {
+    "id": "j020",
+    "stage": "junior",
+    "word": "appear",
+    "phonetic": "/əˈpɪr/",
+    "meaning": "出现",
+    "example": "A rainbow appeared after the rain.",
+    "translation": "雨后出现了一道彩虹。",
+    "note": ""
+  },
+  {
+    "id": "j021",
+    "stage": "junior",
+    "word": "arrive",
+    "phonetic": "/əˈraɪv/",
+    "meaning": "到达",
+    "example": "We arrived at school early.",
+    "translation": "我们很早就到校了。",
+    "note": ""
+  },
+  {
+    "id": "j022",
+    "stage": "junior",
+    "word": "asleep",
+    "phonetic": "/əˈsliːp/",
+    "meaning": "睡着的",
+    "example": "The baby is asleep.",
+    "translation": "宝宝睡着了。",
+    "note": ""
+  },
+  {
+    "id": "j023",
+    "stage": "junior",
+    "word": "attention",
+    "phonetic": "/əˈtenʃən/",
+    "meaning": "注意；关注",
+    "example": "Please pay attention in class.",
+    "translation": "上课请认真听讲。",
+    "note": ""
+  },
+  {
+    "id": "j024",
+    "stage": "junior",
+    "word": "autumn",
+    "phonetic": "/ˈɔːtəm/",
+    "meaning": "秋天",
+    "example": "The leaves turn yellow in autumn.",
+    "translation": "秋天树叶会变黄。",
+    "note": ""
+  },
+  {
+    "id": "j025",
+    "stage": "junior",
+    "word": "avoid",
+    "phonetic": "/əˈvɔɪd/",
+    "meaning": "避免",
+    "example": "Try to avoid making the same mistake.",
+    "translation": "尽量避免犯同样的错误。",
+    "note": ""
+  },
+  {
+    "id": "j026",
+    "stage": "junior",
+    "word": "background",
+    "phonetic": "/ˈbækɡraʊnd/",
+    "meaning": "背景",
+    "example": "The story has an interesting background.",
+    "translation": "这个故事有一个有趣的背景。",
+    "note": ""
+  },
+  {
+    "id": "j027",
+    "stage": "junior",
+    "word": "beginning",
+    "phonetic": "/bɪˈɡɪnɪŋ/",
+    "meaning": "开始",
+    "example": "This is a good beginning.",
+    "translation": "这是一个好的开始。",
+    "note": ""
+  },
+  {
+    "id": "j028",
+    "stage": "junior",
+    "word": "believe",
+    "phonetic": "/bɪˈliːv/",
+    "meaning": "相信",
+    "example": "I believe you can do it.",
+    "translation": "我相信你能做到。",
+    "note": ""
+  },
+  {
+    "id": "j029",
+    "stage": "junior",
+    "word": "below",
+    "phonetic": "/bɪˈloʊ/",
+    "meaning": "在……下面",
+    "example": "The temperature is below zero.",
+    "translation": "温度在零度以下。",
+    "note": ""
+  },
+  {
+    "id": "j030",
+    "stage": "junior",
+    "word": "borrow",
+    "phonetic": "/ˈbɑːroʊ/",
+    "meaning": "借入",
+    "example": "May I borrow your pen?",
+    "translation": "我可以借你的钢笔吗？",
+    "note": ""
+  },
+  {
+    "id": "j031",
+    "stage": "junior",
+    "word": "brave",
+    "phonetic": "/breɪv/",
+    "meaning": "勇敢的",
+    "example": "The brave girl helped the child.",
+    "translation": "勇敢的女孩帮助了那个孩子。",
+    "note": ""
+  },
+  {
+    "id": "j032",
+    "stage": "junior",
+    "word": "bright",
+    "phonetic": "/braɪt/",
+    "meaning": "明亮的；聪明的",
+    "example": "The room is bright and clean.",
+    "translation": "房间明亮又干净。",
+    "note": ""
+  },
+  {
+    "id": "j033",
+    "stage": "junior",
+    "word": "business",
+    "phonetic": "/ˈbɪznəs/",
+    "meaning": "生意；商业",
+    "example": "My uncle runs a small business.",
+    "translation": "我叔叔经营一家小生意。",
+    "note": ""
+  },
+  {
+    "id": "j034",
+    "stage": "junior",
+    "word": "carefully",
+    "phonetic": "/ˈkerfəli/",
+    "meaning": "仔细地",
+    "example": "Please listen carefully.",
+    "translation": "请仔细听。",
+    "note": ""
+  },
+  {
+    "id": "j035",
+    "stage": "junior",
+    "word": "celebrate",
+    "phonetic": "/ˈseləbreɪt/",
+    "meaning": "庆祝",
+    "example": "We celebrate the festival together.",
+    "translation": "我们一起庆祝这个节日。",
+    "note": ""
+  },
+  {
+    "id": "j036",
+    "stage": "junior",
+    "word": "century",
+    "phonetic": "/ˈsentʃəri/",
+    "meaning": "世纪",
+    "example": "This building is over a century old.",
+    "translation": "这座建筑已有一个多世纪的历史。",
+    "note": ""
+  },
+  {
+    "id": "j037",
+    "stage": "junior",
+    "word": "chance",
+    "phonetic": "/tʃæns/",
+    "meaning": "机会；可能性",
+    "example": "This is a good chance to learn.",
+    "translation": "这是一个学习的好机会。",
+    "note": ""
+  },
+  {
+    "id": "j038",
+    "stage": "junior",
+    "word": "character",
+    "phonetic": "/ˈkærəktər/",
+    "meaning": "人物；性格",
+    "example": "My favorite character is the little boy.",
+    "translation": "我最喜欢的人物是那个小男孩。",
+    "note": ""
+  },
+  {
+    "id": "j039",
+    "stage": "junior",
+    "word": "choice",
+    "phonetic": "/tʃɔɪs/",
+    "meaning": "选择",
+    "example": "You have a choice.",
+    "translation": "你有选择的机会。",
+    "note": ""
+  },
+  {
+    "id": "j040",
+    "stage": "junior",
+    "word": "clearly",
+    "phonetic": "/ˈklɪrli/",
+    "meaning": "清楚地",
+    "example": "Please speak clearly.",
+    "translation": "请说清楚。",
+    "note": ""
+  },
+  {
+    "id": "j041",
+    "stage": "junior",
+    "word": "climate",
+    "phonetic": "/ˈklaɪmət/",
+    "meaning": "气候",
+    "example": "The climate here is warm.",
+    "translation": "这里的气候温暖。",
+    "note": ""
+  },
+  {
+    "id": "j042",
+    "stage": "junior",
+    "word": "collect",
+    "phonetic": "/kəˈlekt/",
+    "meaning": "收集",
+    "example": "He likes to collect stamps.",
+    "translation": "他喜欢集邮。",
+    "note": ""
+  },
+  {
+    "id": "j043",
+    "stage": "junior",
+    "word": "comfortable",
+    "phonetic": "/ˈkʌmftərbəl/",
+    "meaning": "舒服的",
+    "example": "These shoes are comfortable.",
+    "translation": "这双鞋很舒服。",
+    "note": ""
+  },
+  {
+    "id": "j044",
+    "stage": "junior",
+    "word": "communication",
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃən/",
+    "meaning": "交流；沟通",
+    "example": "Good communication is important.",
+    "translation": "良好的沟通很重要。",
+    "note": ""
+  },
+  {
+    "id": "j045",
+    "stage": "junior",
+    "word": "compare",
+    "phonetic": "/kəmˈper/",
+    "meaning": "比较",
+    "example": "Don't compare yourself with others.",
+    "translation": "不要拿自己和别人比较。",
+    "note": ""
+  },
+  {
+    "id": "j046",
+    "stage": "junior",
+    "word": "complete",
+    "phonetic": "/kəmˈpliːt/",
+    "meaning": "完成；完整的",
+    "example": "Please complete the task today.",
+    "translation": "请今天完成这项任务。",
+    "note": ""
+  },
+  {
+    "id": "j047",
+    "stage": "junior",
+    "word": "condition",
+    "phonetic": "/kənˈdɪʃən/",
+    "meaning": "状况；条件",
+    "example": "The car is in good condition.",
+    "translation": "这辆车状况良好。",
+    "note": ""
+  },
+  {
+    "id": "j048",
+    "stage": "junior",
+    "word": "continue",
+    "phonetic": "/kənˈtɪnjuː/",
+    "meaning": "继续",
+    "example": "Please continue reading.",
+    "translation": "请继续阅读。",
+    "note": ""
+  },
+  {
+    "id": "j049",
+    "stage": "junior",
+    "word": "conversation",
+    "phonetic": "/ˌkɑːnvərˈseɪʃən/",
+    "meaning": "对话",
+    "example": "We had a short conversation.",
+    "translation": "我们进行了一次简短的交谈。",
+    "note": ""
+  },
+  {
+    "id": "j050",
+    "stage": "junior",
+    "word": "culture",
+    "phonetic": "/ˈkʌltʃər/",
+    "meaning": "文化",
+    "example": "I want to learn about Chinese culture.",
+    "translation": "我想了解中国文化。",
+    "note": ""
+  },
+  {
+    "id": "j051",
+    "stage": "junior",
+    "word": "danger",
+    "phonetic": "/ˈdeɪndʒər/",
+    "meaning": "危险",
+    "example": "The sign warns us of danger.",
+    "translation": "这个标志提醒我们注意危险。",
+    "note": ""
+  },
+  {
+    "id": "j052",
+    "stage": "junior",
+    "word": "dangerous",
+    "phonetic": "/ˈdeɪndʒərəs/",
+    "meaning": "危险的",
+    "example": "It is dangerous to swim here.",
+    "translation": "在这里游泳很危险。",
+    "note": ""
+  },
+  {
+    "id": "j053",
+    "stage": "junior",
+    "word": "decision",
+    "phonetic": "/dɪˈsɪʒən/",
+    "meaning": "决定",
+    "example": "It was a difficult decision.",
+    "translation": "这是一个艰难的决定。",
+    "note": ""
+  },
+  {
+    "id": "j054",
+    "stage": "junior",
+    "word": "develop",
+    "phonetic": "/dɪˈveləp/",
+    "meaning": "发展；培养",
+    "example": "Reading helps develop your mind.",
+    "translation": "阅读有助于开发思维。",
+    "note": ""
+  },
+  {
+    "id": "j055",
+    "stage": "junior",
+    "word": "difference",
+    "phonetic": "/ˈdɪfərəns/",
+    "meaning": "差异；不同",
+    "example": "Can you see the difference?",
+    "translation": "你能看出区别吗？",
+    "note": ""
+  },
+  {
+    "id": "j056",
+    "stage": "junior",
+    "word": "difficult",
+    "phonetic": "/ˈdɪfɪkəlt/",
+    "meaning": "困难的",
+    "example": "This question is difficult.",
+    "translation": "这个问题很难。",
+    "note": ""
+  },
+  {
+    "id": "j057",
+    "stage": "junior",
+    "word": "direction",
+    "phonetic": "/dəˈrekʃən/",
+    "meaning": "方向",
+    "example": "Can you show me the direction?",
+    "translation": "你能告诉我方向吗？",
+    "note": ""
+  },
+  {
+    "id": "j058",
+    "stage": "junior",
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvər/",
+    "meaning": "发现",
+    "example": "Scientists discover new things every day.",
+    "translation": "科学家每天都会有新发现。",
+    "note": ""
+  },
+  {
+    "id": "j059",
+    "stage": "junior",
+    "word": "education",
+    "phonetic": "/ˌedʒuˈkeɪʃən/",
+    "meaning": "教育",
+    "example": "Education is important for everyone.",
+    "translation": "教育对每个人都很重要。",
+    "note": ""
+  },
+  {
+    "id": "j060",
+    "stage": "junior",
+    "word": "especially",
+    "phonetic": "/ɪˈspeʃəli/",
+    "meaning": "尤其；特别",
+    "example": "I like fruit, especially apples.",
+    "translation": "我喜欢水果，尤其是苹果。",
+    "note": ""
+  },
+  {
+    "id": "j061",
+    "stage": "junior",
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "meaning": "经历；经验",
+    "example": "It was a wonderful experience.",
+    "translation": "那是一次美好的经历。",
+    "note": ""
+  },
+  {
+    "id": "j062",
+    "stage": "junior",
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "meaning": "解释",
+    "example": "Can you explain this word?",
+    "translation": "你能解释这个单词吗？",
+    "note": ""
+  },
+  {
+    "id": "j063",
+    "stage": "junior",
+    "word": "favorite",
+    "phonetic": "/ˈfeɪvərɪt/",
+    "meaning": "最喜欢的",
+    "example": "Blue is my favorite color.",
+    "translation": "蓝色是我最喜欢的颜色。",
+    "note": ""
+  },
+  {
+    "id": "j064",
+    "stage": "junior",
+    "word": "finally",
+    "phonetic": "/ˈfaɪnəli/",
+    "meaning": "最后；终于",
+    "example": "We finally reached the station.",
+    "translation": "我们终于到达了车站。",
+    "note": ""
+  },
+  {
+    "id": "j065",
+    "stage": "junior",
+    "word": "foreign",
+    "phonetic": "/ˈfɔːrən/",
+    "meaning": "外国的",
+    "example": "She can speak a foreign language.",
+    "translation": "她会说一门外语。",
+    "note": ""
+  },
+  {
+    "id": "j066",
+    "stage": "junior",
+    "word": "friendly",
+    "phonetic": "/ˈfrendli/",
+    "meaning": "友好的",
+    "example": "Our neighbors are very friendly.",
+    "translation": "我们的邻居非常友好。",
+    "note": ""
+  },
+  {
+    "id": "j067",
+    "stage": "junior",
+    "word": "future",
+    "phonetic": "/ˈfjuːtʃər/",
+    "meaning": "未来",
+    "example": "I want to be a doctor in the future.",
+    "translation": "我将来想成为一名医生。",
+    "note": ""
+  },
+  {
+    "id": "j068",
+    "stage": "junior",
+    "word": "government",
+    "phonetic": "/ˈɡʌvərnmənt/",
+    "meaning": "政府",
+    "example": "The government built a new school.",
+    "translation": "政府建了一所新学校。",
+    "note": ""
+  },
+  {
+    "id": "j069",
+    "stage": "junior",
+    "word": "healthy",
+    "phonetic": "/ˈhelθi/",
+    "meaning": "健康的",
+    "example": "Eating vegetables keeps us healthy.",
+    "translation": "吃蔬菜有助于保持健康。",
+    "note": ""
+  },
+  {
+    "id": "j070",
+    "stage": "junior",
+    "word": "imagine",
+    "phonetic": "/ɪˈmædʒɪn/",
+    "meaning": "想象",
+    "example": "Can you imagine life without phones?",
+    "translation": "你能想象没有手机的生活吗？",
+    "note": ""
+  },
+  {
+    "id": "j071",
+    "stage": "junior",
+    "word": "important",
+    "phonetic": "/ɪmˈpɔːrtənt/",
+    "meaning": "重要的",
+    "example": "Family is important to me.",
+    "translation": "家庭对我来说很重要。",
+    "note": ""
+  },
+  {
+    "id": "j072",
+    "stage": "junior",
+    "word": "improve",
+    "phonetic": "/ɪmˈpruːv/",
+    "meaning": "提高；改善",
+    "example": "I want to improve my English.",
+    "translation": "我想提高英语水平。",
+    "note": ""
+  },
+  {
+    "id": "j073",
+    "stage": "junior",
+    "word": "include",
+    "phonetic": "/ɪnˈkluːd/",
+    "meaning": "包括",
+    "example": "The price includes breakfast.",
+    "translation": "价格包含早餐。",
+    "note": ""
+  },
+  {
+    "id": "j074",
+    "stage": "junior",
+    "word": "information",
+    "phonetic": "/ˌɪnfərˈmeɪʃən/",
+    "meaning": "信息",
+    "example": "I need more information.",
+    "translation": "我需要更多信息。",
+    "note": ""
+  },
+  {
+    "id": "j075",
+    "stage": "junior",
+    "word": "instead",
+    "phonetic": "/ɪnˈsted/",
+    "meaning": "代替；反而",
+    "example": "Let's walk instead of taking a bus.",
+    "translation": "我们走路吧，不坐公交车了。",
+    "note": ""
+  },
+  {
+    "id": "j076",
+    "stage": "junior",
+    "word": "introduce",
+    "phonetic": "/ˌɪntrəˈduːs/",
+    "meaning": "介绍",
+    "example": "Let me introduce my friend.",
+    "translation": "让我介绍一下我的朋友。",
+    "note": ""
+  },
+  {
+    "id": "j077",
+    "stage": "junior",
+    "word": "invite",
+    "phonetic": "/ɪnˈvaɪt/",
+    "meaning": "邀请",
+    "example": "I want to invite you to my party.",
+    "translation": "我想邀请你参加我的聚会。",
+    "note": ""
+  },
+  {
+    "id": "j078",
+    "stage": "junior",
+    "word": "journey",
+    "phonetic": "/ˈdʒɜːrni/",
+    "meaning": "旅行；旅程",
+    "example": "The journey took three hours.",
+    "translation": "这段旅程花了三个小时。",
+    "note": ""
+  },
+  {
+    "id": "j079",
+    "stage": "junior",
+    "word": "knowledge",
+    "phonetic": "/ˈnɑːlɪdʒ/",
+    "meaning": "知识",
+    "example": "Books give us knowledge.",
+    "translation": "书籍给我们知识。",
+    "note": ""
+  },
+  {
+    "id": "j080",
+    "stage": "junior",
+    "word": "language",
+    "phonetic": "/ˈlæŋɡwɪdʒ/",
+    "meaning": "语言",
+    "example": "English is an important language.",
+    "translation": "英语是一门重要的语言。",
+    "note": ""
+  },
+  {
+    "id": "j081",
+    "stage": "junior",
+    "word": "message",
+    "phonetic": "/ˈmesɪdʒ/",
+    "meaning": "消息；信息",
+    "example": "I left you a message.",
+    "translation": "我给你留了一条消息。",
+    "note": ""
+  },
+  {
+    "id": "j082",
+    "stage": "junior",
+    "word": "mistake",
+    "phonetic": "/mɪˈsteɪk/",
+    "meaning": "错误",
+    "example": "Everyone makes mistakes.",
+    "translation": "每个人都会犯错。",
+    "note": ""
+  },
+  {
+    "id": "j083",
+    "stage": "junior",
+    "word": "necessary",
+    "phonetic": "/ˈnesəseri/",
+    "meaning": "必要的",
+    "example": "Water is necessary for life.",
+    "translation": "水是生命必需的。",
+    "note": ""
+  },
+  {
+    "id": "j084",
+    "stage": "junior",
+    "word": "opinion",
+    "phonetic": "/əˈpɪnjən/",
+    "meaning": "意见；看法",
+    "example": "What is your opinion?",
+    "translation": "你的看法是什么？",
+    "note": ""
+  },
+  {
+    "id": "j085",
+    "stage": "junior",
+    "word": "patient",
+    "phonetic": "/ˈpeɪʃənt/",
+    "meaning": "有耐心的；病人",
+    "example": "Please be patient with yourself.",
+    "translation": "请对自己有耐心。",
+    "note": ""
+  },
+  {
+    "id": "j086",
+    "stage": "junior",
+    "word": "perhaps",
+    "phonetic": "/pərˈhæps/",
+    "meaning": "也许；可能",
+    "example": "Perhaps it will rain tomorrow.",
+    "translation": "明天也许会下雨。",
+    "note": ""
+  },
+  {
+    "id": "j087",
+    "stage": "junior",
+    "word": "possible",
+    "phonetic": "/ˈpɑːsəbəl/",
+    "meaning": "可能的",
+    "example": "Is it possible to finish today?",
+    "translation": "今天完成有可能吗？",
+    "note": ""
+  },
+  {
+    "id": "j088",
+    "stage": "junior",
+    "word": "practice",
+    "phonetic": "/ˈpræktɪs/",
+    "meaning": "练习",
+    "example": "Practice speaking English every day.",
+    "translation": "每天练习说英语。",
+    "note": ""
+  },
+  {
+    "id": "j089",
+    "stage": "junior",
+    "word": "prepare",
+    "phonetic": "/prɪˈper/",
+    "meaning": "准备",
+    "example": "I need to prepare for the test.",
+    "translation": "我需要为考试做准备。",
+    "note": ""
+  },
+  {
+    "id": "j090",
+    "stage": "junior",
+    "word": "problem",
+    "phonetic": "/ˈprɑːbləm/",
+    "meaning": "问题",
+    "example": "We can solve this problem together.",
+    "translation": "我们可以一起解决这个问题。",
+    "note": ""
+  },
+  {
+    "id": "j091",
+    "stage": "junior",
+    "word": "protect",
+    "phonetic": "/prəˈtekt/",
+    "meaning": "保护",
+    "example": "We should protect wild animals.",
+    "translation": "我们应该保护野生动物。",
+    "note": ""
+  },
+  {
+    "id": "j092",
+    "stage": "junior",
+    "word": "receive",
+    "phonetic": "/rɪˈsiːv/",
+    "meaning": "收到",
+    "example": "I received your letter yesterday.",
+    "translation": "我昨天收到了你的信。",
+    "note": ""
+  },
+  {
+    "id": "j093",
+    "stage": "junior",
+    "word": "remember",
+    "phonetic": "/rɪˈmembər/",
+    "meaning": "记得",
+    "example": "Remember to bring your book.",
+    "translation": "记得带上你的书。",
+    "note": ""
+  },
+  {
+    "id": "j094",
+    "stage": "junior",
+    "word": "responsible",
+    "phonetic": "/rɪˈspɑːnsəbəl/",
+    "meaning": "负责的",
+    "example": "We are responsible for our actions.",
+    "translation": "我们要为自己的行为负责。",
+    "note": ""
+  },
+  {
+    "id": "j095",
+    "stage": "junior",
+    "word": "result",
+    "phonetic": "/rɪˈzʌlt/",
+    "meaning": "结果",
+    "example": "The result was better than I expected.",
+    "translation": "结果比我预想的好。",
+    "note": ""
+  },
+  {
+    "id": "j096",
+    "stage": "junior",
+    "word": "simple",
+    "phonetic": "/ˈsɪmpəl/",
+    "meaning": "简单的",
+    "example": "The answer is simple.",
+    "translation": "答案很简单。",
+    "note": ""
+  },
+  {
+    "id": "j097",
+    "stage": "junior",
+    "word": "suggest",
+    "phonetic": "/səˈdʒest/",
+    "meaning": "建议",
+    "example": "I suggest taking a short break.",
+    "translation": "我建议休息一会儿。",
+    "note": ""
+  },
+  {
+    "id": "j098",
+    "stage": "junior",
+    "word": "useful",
+    "phonetic": "/ˈjuːsfəl/",
+    "meaning": "有用的",
+    "example": "This is a useful book.",
+    "translation": "这是一本有用的书。",
+    "note": ""
+  },
+  {
+    "id": "j099",
+    "stage": "junior",
+    "word": "wonderful",
+    "phonetic": "/ˈwʌndərfəl/",
+    "meaning": "精彩的；极好的",
+    "example": "We had a wonderful day.",
+    "translation": "我们度过了美好的一天。",
+    "note": ""
+  },
+  {
+    "id": "j100",
+    "stage": "junior",
+    "word": "successful",
+    "phonetic": "/səkˈsesfəl/",
+    "meaning": "成功的",
+    "example": "Hard work can make you successful.",
+    "translation": "努力可以让你成功。",
+    "note": ""
   }
 ]
