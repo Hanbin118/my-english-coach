@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": "p001",
+    "stage": "primary",
+    "word": "apple",
+    "phonetic": "/ˈæpəl/",
+    "meaning": "苹果",
+    "example": "I eat an apple every day.",
+    "translation": "我每天吃一个苹果。",
+    "note": "注意开头元音发音。"
+  },
+  {
+    "id": "p002",
+    "stage": "primary",
+    "word": "family",
+    "phonetic": "/ˈfæməli/",
+    "meaning": "家庭；家人",
+    "example": "I love my family.",
+    "translation": "我爱我的家人。",
+    "note": "重音在第一个音节。"
+  },
+  {
+    "id": "j001",
+    "stage": "junior",
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "meaning": "环境",
+    "example": "We should protect the environment.",
+    "translation": "我们应该保护环境。",
+    "note": "注意重音位置。"
+  },
+  {
+    "id": "j002",
+    "stage": "junior",
+    "word": "decide",
+    "phonetic": "/dɪˈsaɪd/",
+    "meaning": "决定",
+    "example": "I decided to study English.",
+    "translation": "我决定学习英语。",
+    "note": "注意词尾的 /d/。"
+  },
+  {
+    "id": "s001",
+    "stage": "senior",
+    "word": "appreciate",
+    "phonetic": "/əˈpriːʃieɪt/",
+    "meaning": "欣赏；感激",
+    "example": "I really appreciate your help.",
+    "translation": "我非常感谢你的帮助。",
+    "note": "注意中间的重读音节。"
+  },
+  {
+    "id": "s002",
+    "stage": "senior",
+    "word": "approach",
+    "phonetic": "/əˈproʊtʃ/",
+    "meaning": "方法；接近",
+    "example": "We need a better approach.",
+    "translation": "我们需要一个更好的方法。",
+    "note": "注意词尾 /tʃ/。"
+  },
+  {
+    "id": "c001",
+    "stage": "college",
+    "word": "analyze",
+    "phonetic": "/ˈænəlaɪz/",
+    "meaning": "分析",
+    "example": "We need to analyze the results.",
+    "translation": "我们需要分析结果。",
+    "note": "注意第一个音节重读。"
+  },
+  {
+    "id": "c002",
+    "stage": "college",
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪfɪkənt/",
+    "meaning": "重要的；显著的",
+    "example": "This is a significant change.",
+    "translation": "这是一个显著的变化。",
+    "note": "注意重音在第二个音节。"
+  },
+  {
+    "id": "cet4-001",
+    "stage": "cet4",
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "meaning": "维持；保持",
+    "example": "We should maintain a healthy lifestyle.",
+    "translation": "我们应该保持健康的生活方式。",
+    "note": "注意两个音节的发音。"
+  },
+  {
+    "id": "cet4-002",
+    "stage": "cet4",
+    "word": "benefit",
+    "phonetic": "/ˈbenɪfɪt/",
+    "meaning": "益处；使受益",
+    "example": "Exercise can benefit your health.",
+    "translation": "运动有益于你的健康。",
+    "note": "注意第一个音节重读。"
+  },
+  {
+    "id": "cet6-001",
+    "stage": "cet6",
+    "word": "inevitable",
+    "phonetic": "/ɪnˈevɪtəbəl/",
+    "meaning": "不可避免的",
+    "example": "Change is inevitable.",
+    "translation": "变化是不可避免的。",
+    "note": "注意第二个音节重读。"
+  },
+  {
+    "id": "cet6-002",
+    "stage": "cet6",
+    "word": "comprehensive",
+    "phonetic": "/ˌkɑːmprɪˈhensɪv/",
+    "meaning": "全面的；综合的",
+    "example": "We need a comprehensive plan.",
+    "translation": "我们需要一个全面的计划。",
+    "note": "注意重音在第三个音节。"
+  }
+]
